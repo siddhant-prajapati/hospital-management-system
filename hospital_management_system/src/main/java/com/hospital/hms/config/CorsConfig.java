@@ -21,7 +21,8 @@ public class CorsConfig {
         config.setAllowCredentials(true);
         config.setAllowedOrigins(List.of(
                 "http://localhost:5173",   // Vite default
-                "http://localhost:3000"    // CRA / other
+                "http://localhost:3000",    // CRA / other
+                "https://hospital-management-system-one-neon-74.vercel.app"
         ));
         config.setAllowedHeaders(List.of("*"));
         config.setAllowedMethods(List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
